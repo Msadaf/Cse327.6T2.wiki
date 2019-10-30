@@ -23,7 +23,7 @@
 * Add user story columns in Trello
 
 |              Action            |Allocated team member(s)|  Deadline  |
-| -------------                  |:-------------:         |  -----:    |
+| -------------                  |:-------------:         |------      |
 |Check  coding standards         |        AN,SM           | 02/11/2019 |
 |Check documentation tool        |         MS             | 02/11/2019 |
 |Add user story columns in Trello|         NA             | 01/11/2019 |
