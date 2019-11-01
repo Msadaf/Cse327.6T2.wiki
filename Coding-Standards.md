@@ -5,13 +5,14 @@ Identifier Naming and Capitalization:
 * Method names start with a lower case letter.
 * Multi-word identifiers are internally capitalized.
 * not useable hyphens or underscores to separate multi-word identifiers (except for constants, which have all upper case letters).
+
 **NAMING CONVENTIONS:**
 Java uses CamelCase as a practice for writing names of methods, variables, classes, packages and constants.
 
 **1. Classes and Interfaces:**
-•	Class names should be nouns, in mixed case with the first letter of each internal word capitalized. Interfaces name
-should also be capitalized just like class names.
-•	Use whole words and must avoid acronyms and abbreviations.
+* Class names should be nouns, in mixed case with the first letter of each internal word capitalized. Interfaces name
+* should also be capitalized just like class names.
+* Use whole words and must avoid acronyms and abbreviations.
 
 Examples:
 interface Bicycle
@@ -21,9 +22,9 @@ interface Sport
 class Football implements Sport
 
 **2.Methods:**
-        •  Methods begin with a lower case letter. 
-        •  Methods should be verbs, in mixed case with the first letter lowercase and with the first letter of each internal word capitalized.
-        •  Multi-word identifiers are internally capitalized in methods (CamelCase).
+* Methods begin with a lower case letter. 
+* Methods should be verbs, in mixed case with the first letter lowercase and with the first letter of each internal word capitalized.
+* Multi-word identifiers are internally capitalized in methods (CamelCase).
 
 
 Examples:
