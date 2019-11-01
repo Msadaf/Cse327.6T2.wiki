@@ -55,4 +55,10 @@ Some other casing like snake case are also used in java. Snake case is the pract
 In Java, snake case uses for static final constants and enum values.
 
 
+**References:**
+https://www.geeksforgeeks.org/java-naming-conventions/
+https://en.wikipedia.org/wiki/Snake_case
+https://www2.hawaii.edu/~walbritt/ics211/materials/standard.htm
+
+
  
