@@ -1,10 +1,10 @@
 **Coding Standards of JAVA:**
 Identifier Naming and Capitalization:
-# Descriptive names for all variables, function names, constants, and other identifiers.
-# Class names start with an upper case letter.
-# Method names start with a lower case letter.
-# Multi-word identifiers are internally capitalized.
-# not useable hyphens or underscores to separate multi-word identifiers (except for constants, which have all upper case letters).
+* Descriptive names for all variables, function names, constants, and other identifiers.
+* Class names start with an upper case letter.
+* Method names start with a lower case letter.
+* Multi-word identifiers are internally capitalized.
+* not useable hyphens or underscores to separate multi-word identifiers (except for constants, which have all upper case letters).
 **NAMING CONVENTIONS:**
 Java uses CamelCase as a practice for writing names of methods, variables, classes, packages and constants.
 
