@@ -1,5 +1,5 @@
 
-****Naming Conventions ****
+## Naming Conventions 
 
 **Casings :**
 
@@ -22,61 +22,61 @@
 Ex : MAX_WIDTH
 
 ****Member Order :****
- public static properties
- public properties
- protected properties
- private properties
+ 1. public static properties
+1.  public properties
+1.  protected properties
+1.  private properties
 
- public constructors
- protected constructors
- private constructors
+1.  public constructors
+1.  protected constructors
+1.  private constructors
 
- methods
- non-static methods
+1.  methods
+1.  non-static methods
 
-****Layout Conventions ****
-•	Avoid line lengths longer than 80 character.
-•	Indent a fixed number of spaces. We recommend 4.
-•	Use parenthesis  to contain list of parameters in method.
-•	Use parenthesis () after keywords if, else, do, while, for and foreach.
-•	Use braces {}  to define a block of code, for classes, methods and local scopes.
-•	Use brackets [] to declare array types and use when dereferencing array values.
-•	Use semicolon ; to terminate statements.
-•	Use comma , separate consecutive identifiers in a variable declarations .
-•	Use comma , to chain statements together inside a for statement.
-•	Use colons :: to create a method or constructor references.
-•	Use period . to separate package names from subpackages and classes and also use to separate  a variable or method from a reference variable.
-•	**Blank lines :**
-1.	Between sections of a source file.
-2.	Between class and interfaces definition.
-3.	Between methods.
-4.	Between the local variables in a method and its first statement.
-5.	Before a block and single-line comment. 
-6.	Between logical sections inside a method to improve readability.
-7.	Don't put more than one statement on a line.
+## Layout Conventions 
+* Avoid line lengths longer than 80 character.
+* Indent a fixed number of spaces. We recommend 4.
+* Use parenthesis  to contain list of parameters in method. •	Use parenthesis () after keywords if, else, do, while, for and foreach.
+* Use braces {}  to define a block of code, for classes, methods and local scopes.
+* Use brackets [] to declare array types and use when dereferencing array values.
+* Use semicolon ; to terminate statemente.
+* Use comma , separate consecutive identifiers in a variable declarations .
+* Use comma , to chain statements together inside a for statement.
+* Use colons :: to create a method or constructor references.
+* Use period . to separate package names from subpackages and classes and also use to separate  a variable or method from a reference variable.
 
-
-•	**Blank Spaces :**
-1.	Appear after commas in argument lists.
-2.	All binary operators  except . should be separated by operands by space. but spaces never use in unary operators such as unary minus, increment(“++”), decrement(“--”).
-3.	The expressions in a for statement should be separated by blank spaces.
-4.	Casts should be followed by a blank.
-5.	A keyword followed by a parenthesis should be separated by a space.
-6.	Do not put spaces before a semicolon. 
-7.	Do not put spaces between an object name, the . separator, and a method name.
-8.	Do not put spaces between a method name and its left parenthesis.
+* # Blank lines :
+1.Between sections of a source file.
+2.Between class and interfaces definition.
+3.Between methods.
+4.Between the local variables in a method and its first statement.
+5.Before a block and single-line comment. 
+6.Between logical sections inside a method to improve readability.
+7.Don't put more than one statement on a line.
 
 
-****Comments**** 
-1.	Multi-line comments : This type of comments must begin with /* and end with*/ .
-Example :
+* **Blank Spaces :**
+1. 1.Appear after commas in argument lists.
+1. 2.All binary operators  except . should be separated by operands by space. but spaces never use in unary operators such as unary minus, increment(“++”), decrement(“--”).
+1. 3.The expressions in a for statement should be separated by blank spaces.
+1. 4.Casts should be followed by a blank.
+1. 5.A keyword followed by a parenthesis should be separated by a space.
+1. 6.Do not put spaces before a semicolon. 
+1. 7.Do not put spaces between an object name, the . separator, and a method name.
+1. 8.Do not put spaces between a method name and its left parenthesis.
+
+
+##Comments
+* 1.Multi-line comments : This type of comments must begin with /* and end with*/ .
+ Example :
 
 /* This is a java program.
 Call this file “example.Java” */
 
-2.	Single-line comments : It begins with // and ends at the end of the line.
+* 2.Single-line comments : It begins with // and ends at the end of the line.
 Example :
-              int num ;  // this declares a variable called num.
+               int num ;  // this declares a variable called num.
 
 
 
