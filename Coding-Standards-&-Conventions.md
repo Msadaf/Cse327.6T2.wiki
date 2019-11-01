@@ -48,12 +48,12 @@ Ex : MAX_WIDTH
 
 * # Blank lines :
 1.Between sections of a source file.
-2.Between class and interfaces definition.
-3.Between methods.
-4.Between the local variables in a method and its first statement.
-5.Before a block and single-line comment. 
-6.Between logical sections inside a method to improve readability.
-7.Don't put more than one statement on a line.
+1.Between class and interfaces definition.
+1.Between methods.
+1.Between the local variables in a method and its first statement.
+1.Before a block and single-line comment. 
+1.Between logical sections inside a method to improve readability.
+1.Don't put more than one statement on a line.
 
 
 * **Blank Spaces :**
@@ -75,18 +75,16 @@ Ex : MAX_WIDTH
 Call this file “example.Java” */
 
 * 2.Single-line comments : It begins with // and ends at the end of the line.
-Example :
-               int num ;  // this declares a variable called num.
+Example :  int num ;  // this declares a variable called num.
 
 
 
 ****References**** 
-•	https://android.jlelse.eu/java-coding-standards-ee1687a82ec2
-•	https://www.oracle.com/technetwork/java/codeconventions-150003.pdf
-•	https://stackoverflow.com/questions/15085549/how-to-check-for-java-class-member-order
-•	https://en.wikipedia.org/wiki/Naming_convention_(programming)?fbclid=IwAR1yJCZzBRvQ5cJrCT_RppcLLSBD4zyhZB6IP0L3fiv7Ge5EWkODtYhA8FA#Java
-•	http://iiti.ac.in/people/~tanimad/JavaTheCompleteReference.pdf
-•	https://introcs.cs.princeton.edu/java/11style/
+	https://android.jlelse.eu/java-coding-standards-ee1687a82ec2
+	https://www.oracle.com/technetwork/java/codeconventions-150003.pdf
+	https://stackoverflow.com/questions/15085549/how-to-check-for-java-class-member-order
+	https://en.wikipedia.org/wiki/Naming_convention_(programming)?fbclid=IwAR1yJCZzBRvQ5cJrCT_RppcLLSBD4zyhZB6IP0L3fiv7Ge5EWkODtYhA8FA#Java	http://iiti.ac.in/people/~tanimad/JavaTheCompleteReference.pdf
+	https://introcs.cs.princeton.edu/java/11style/
 
 
 
