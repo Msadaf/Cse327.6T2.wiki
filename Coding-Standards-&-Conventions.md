@@ -46,28 +46,28 @@ Ex : MAX_WIDTH
 * Use colons :: to create a method or constructor references.
 * Use period . to separate package names from subpackages and classes and also use to separate  a variable or method from a reference variable.
 
-* # Blank lines :
-1.Between sections of a source file.
-1.Between class and interfaces definition.
-1.Between methods.
-1.Between the local variables in a method and its first statement.
-1.Before a block and single-line comment. 
-1.Between logical sections inside a method to improve readability.
-1.Don't put more than one statement on a line.
+* **Blank lines :**
+1. Between sections of a source file.
+1. Between class and interfaces definition.
+1. Between methods.
+1. Between the local variables in a method and its first statement.
+1. Before a block and single-line comment. 
+1. Between logical sections inside a method to improve readability.
+1. Don't put more than one statement on a line.
 
 
 * **Blank Spaces :**
-1.Appear after commas in argument lists.
-1.All binary operators  except . should be separated by operands by space. but spaces never use in unary operators such as unary minus, increment(“++”), decrement(“--”).
-1.The expressions in a for statement should be separated by blank spaces.
-1.Casts should be followed by a blank.
-1.A keyword followed by a parenthesis should be separated by a space.
-1.Do not put spaces before a semicolon. 
-1.Do not put spaces between an object name, the . separator, and a method name.
-1.Do not put spaces between a method name and its left parenthesis.
+1. Appear after commas in argument lists.****
+1. All binary operators  except . should be separated by operands by space. but spaces never use in unary operators such as unary minus, increment(“++”), decrement(“--”).****
+1. The expressions in a for statement should be separated by blank spaces.****
+1. Casts should be followed by a blank.****
+1. A keyword followed by a parenthesis should be separated by a space.****
+1. Do not put spaces before a semicolon. ****
+1. Do not put spaces between an object name, the . separator, and a method name.****
+1. Do not put spaces between a method name and its left parenthesis.****
 
 
-##Comments
+`#`#Comments
 * 1.Multi-line comments : This type of comments must begin with /* and end with*/ .
  Example :
 
@@ -83,7 +83,8 @@ Example :  int num ;  // this declares a variable called num.
 	https://android.jlelse.eu/java-coding-standards-ee1687a82ec2
 	https://www.oracle.com/technetwork/java/codeconventions-150003.pdf
 	https://stackoverflow.com/questions/15085549/how-to-check-for-java-class-member-order
-	https://en.wikipedia.org/wiki/Naming_convention_(programming)?fbclid=IwAR1yJCZzBRvQ5cJrCT_RppcLLSBD4zyhZB6IP0L3fiv7Ge5EWkODtYhA8FA#Java	http://iiti.ac.in/people/~tanimad/JavaTheCompleteReference.pdf
+	https://en.wikipedia.org/wiki/Naming_convention_(programming)fbclid=IwAR1yJCZzBRvQ5cJrCT_RppcLLSBD4zyhZB6IP0L3fiv7Ge5EWkODtYhA8FA#Java	
+http://iiti.ac.in/people/~tanimad/JavaTheCompleteReference.pdf
 	https://introcs.cs.princeton.edu/java/11style/
 
 
