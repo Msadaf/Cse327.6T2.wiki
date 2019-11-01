@@ -21,7 +21,7 @@
 * CONSTANTS : Usually constant name should be noun. It should contain only uppercase If it contains multiple word than words are separated with ( _ ) underscore symbol. Usually we declare constants with public static and final modifiers. 
 Ex : MAX_WIDTH
 
-****Member Order :****
+## Member Order :
  1. public static properties
 1.  public properties
 1.  protected properties
@@ -57,14 +57,14 @@ Ex : MAX_WIDTH
 
 
 * **Blank Spaces :**
-1. 1.Appear after commas in argument lists.
-1. 2.All binary operators  except . should be separated by operands by space. but spaces never use in unary operators such as unary minus, increment(“++”), decrement(“--”).
-1. 3.The expressions in a for statement should be separated by blank spaces.
-1. 4.Casts should be followed by a blank.
-1. 5.A keyword followed by a parenthesis should be separated by a space.
-1. 6.Do not put spaces before a semicolon. 
-1. 7.Do not put spaces between an object name, the . separator, and a method name.
-1. 8.Do not put spaces between a method name and its left parenthesis.
+1.Appear after commas in argument lists.
+1.All binary operators  except . should be separated by operands by space. but spaces never use in unary operators such as unary minus, increment(“++”), decrement(“--”).
+1.The expressions in a for statement should be separated by blank spaces.
+1.Casts should be followed by a blank.
+1.A keyword followed by a parenthesis should be separated by a space.
+1.Do not put spaces before a semicolon. 
+1.Do not put spaces between an object name, the . separator, and a method name.
+1.Do not put spaces between a method name and its left parenthesis.
 
 
 ##Comments
