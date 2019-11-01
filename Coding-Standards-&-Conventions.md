@@ -67,7 +67,7 @@ Ex : MAX_WIDTH
 1. Do not put spaces between a method name and its left parenthesis.****
 
 
-`#`#Comments
+## `Comment
 * 1.Multi-line comments : This type of comments must begin with /* and end with*/ .
  Example :
 
