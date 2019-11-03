@@ -9,12 +9,12 @@
 * If any type of verification doesn’t workout then automatically a verification code will be sent to a trusted contact.
 
 ### Confirmation:
-1. _Success_:
+**1.** ***Success:***
 valid user authentication and refer to Home Page.
 
 a. “Confirmed” ticked – store and avoid authentication next time.
 
-2._Failure_:
+**2.** ***Failure:***
  display message  -“ ”
 a.  Incorrect digits entered
 b.  Didn’t get any code for confirmation? Try again.
@@ -33,12 +33,12 @@ b.  Didn’t get any code for confirmation? Try again.
 
 ### Confirmation:
 
-1.***Success:*** 
+**1.** ***Success:*** 
 Valid information and refer to page as per notifications. (such as if its about adding passwords then it will direct to View cards and Credentials) 
 a. go to referred page and take usual steps.
 
 
-2.***Failure:***
+**2.** ***Failure:***
 
 display message - “”
 
