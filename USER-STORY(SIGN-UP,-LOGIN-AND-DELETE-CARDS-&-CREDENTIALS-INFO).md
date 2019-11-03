@@ -3,9 +3,12 @@
 
 
 **As a User I want to**
+
 **`Sign Up`**
+
 **To Use this service**
 
+----
 
 ### **Confirmation:**
 * 	Input data fields to enter 1.Email Address 2.Phone Number 3.Birth Date 4.Password 5.Security Question
@@ -33,8 +36,12 @@ display message - “”
 
  # LOG IN
 **As a User I want to**
+
 **`Log In`**
+
 **To Use this service**
+
+----
 ### **Confirmation:**
 * 	Input data field 1.Username 2.Password 3. ReCaptcha. 
 * 	Username specification- use valid phone no.
@@ -58,8 +65,13 @@ display message  -“ ”
 
 # Delete Card and Credentials Info
 
-**As a User I want to`Delete Card and Credentials Info` as my wish Of this service**
+**As a User I want to**
 
+**`Delete Card and Credentials Info` as my wish**
+
+ **Of this service**
+
+----
 ### **Confirmation:**
 *	If users want to delete any cards and credentials info, then obviously they have to first go through the ‘sign up’ and ‘add cards and credentials info’ procedure.
 *	During deleting any cards and credentials info, they have to use password for security purpose. 
