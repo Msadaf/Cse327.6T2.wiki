@@ -27,7 +27,7 @@
 
 |              Action            |Allocated team member(s)|  Deadline  |
 | -------------                  |:-------------:         |------      |
-|Do UI diagrams                  |       NA,MS,AN,SM      | 11/11/2019 |
+|Do UI diagrams                  |       NA,MS,AN,SM      | 12/11/2019 |
 | Draw ER diagram                |         MS,NA          | 13/11/2019 |
 |Write schema                    |         AN,SM          | 14/11/2019 |
 |Do study on git merge conflict  |       NA,MS,AN,SM      | 15/11/2019 |
