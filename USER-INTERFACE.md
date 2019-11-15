@@ -4,6 +4,21 @@
 # LOG IN  
 <img src="https://user-images.githubusercontent.com/37190335/68962221-43df0b80-07fe-11ea-9a66-4c8851c459ae.jpg" width="200" height="400">
 
-# LOG IN  
-<img src="https://user-images.githubusercontent.com/37190335/68962221-43df0b80-07fe-11ea-9a66-4c8851c459ae.jpg" width="200" height="400">
+
+# Home 
+<img src="https://user-images.githubusercontent.com/37190335/68962229-48a3bf80-07fe-11ea-8691-0303d17f50ed.jpg" width="200" height="400">
+
+# ADD CARDS AND CREDENTIALS
+<img src="https://user-images.githubusercontent.com/37190335/68962241-4e010a00-07fe-11ea-88eb-2107e5c1f054.jpg" width="200" height="400">
+
+# VIEW CARDS AND CREDENTIALS
+<img src="https://user-images.githubusercontent.com/37190335/68962248-535e5480-07fe-11ea-86ab-fab8116f0165.jpg" width="200" height="400">
+
+# VIEW CARDS AND CREDENTIALS
+<img src="https://user-images.githubusercontent.com/37190335/68962248-535e5480-07fe-11ea-86ab-fab8116f0165.jpg" width="200" height="400">
+
+
+
+
+
  
