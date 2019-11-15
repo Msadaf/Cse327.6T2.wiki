@@ -1,5 +1,5 @@
 
-# Snake Casing
+# Snake Casing In JAVA
 
 Snake case is the practice of writing compound words or phrases in which the elements are separated with one underscore character (_) and no spaces, with each element's initial letter usually lowercase within the compound and the first letter either upper- or lowercase. For example, "foo_bar" and "Hello_world".
 
