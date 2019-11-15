@@ -4,6 +4,8 @@
 # LOG IN  
 <img src="https://user-images.githubusercontent.com/37190335/68962221-43df0b80-07fe-11ea-9a66-4c8851c459ae.jpg" width="200" height="400">
 
+# SIGN UP  
+<img src="https://user-images.githubusercontent.com/37190335/68963928-493e5500-0802-11ea-8f6f-d65d9b48f261.jpg" width="200" height="400">
 
 # Home 
 <img src="https://user-images.githubusercontent.com/37190335/68962229-48a3bf80-07fe-11ea-8691-0303d17f50ed.jpg" width="200" height="400">
@@ -14,8 +16,8 @@
 # VIEW CARDS AND CREDENTIALS
 <img src="https://user-images.githubusercontent.com/37190335/68962248-535e5480-07fe-11ea-86ab-fab8116f0165.jpg" width="200" height="400">
 
-# VIEW CARDS AND CREDENTIALS
-<img src="https://user-images.githubusercontent.com/37190335/68962248-535e5480-07fe-11ea-86ab-fab8116f0165.jpg" width="200" height="400">
+# VIEW CARDS INFO
+<img src="https://user-images.githubusercontent.com/37190335/68963859-24e27880-0802-11ea-96f2-bb0aae01caa4.jpg" width="200" height="400">
 
 
 
