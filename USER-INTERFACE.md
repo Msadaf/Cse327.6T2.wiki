@@ -19,12 +19,21 @@
 # VIEW CARDS INFO
 <img src="https://user-images.githubusercontent.com/37190335/68963859-24e27880-0802-11ea-96f2-bb0aae01caa4.jpg" width="200" height="400">
 
+# EDIT
+<img src="https://user-images.githubusercontent.com/37190335/68965435-fcf51400-0805-11ea-9570-94f26f329472.jpg"
+ width="200" height="400">
+
+# DELETE
+<img src="https://user-images.githubusercontent.com/37190335/68965440-ff576e00-0805-11ea-9e4a-a2e5b47f532a.png" width="400" height="400">
+
 # VIEW HISTORY
 <img src="https://user-images.githubusercontent.com/37190335/68963916-4479a100-0802-11ea-8e1c-7ebfe382c91f.jpg" width="200" height="400">
 
 # SHARE
 <img src="https://user-images.githubusercontent.com/37190335/68963920-46dbfb00-0802-11ea-8a3a-204b08fc601f.jpg" width="200" height="400">
 
+# SEARCH
+<img src="https://user-images.githubusercontent.com/37190335/68965796-d7b4d580-0806-11ea-8c15-f42496db0131.jpg" width="200" height="400">
 
 
 
