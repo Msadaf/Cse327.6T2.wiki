@@ -12,6 +12,17 @@ Example:
         Input : Here comes the garden 
         
         Output : here_comes_the_garden
+## Conventions for java
+* _PACKAGES_: Names should be in lowercase. Ex : anyname
+* _CLASS_ : Usually class name should be noun starting with uppercase letter. If it contains multiple word than every inner word should start with uppercase. Ex : String, StringBuffer, Dog 
+* _INTERFACE_ : Usually interface name should be adjective starting with uppercase letter. If it contains multiple word than every inner word should start with uppercase. Ex: Runnable, Serializable, Comparable 
+* _METHOD_ : Usually method name should either be verb or verb noun combination starting with lower letter. If it contains multiple word than every inner word should start with uppercase.
+Eg: print(), sleep(), setSalary().
+* _VARIABLE_ : Usually variable name should be noun starting with lowercase letter. If it contains multiple word than every inner word should start with uppercase. Ex: name, age. MobileNumber
+* _CONSTANTS_ : Usually constant name should be noun. It should contain only uppercase If it contains multiple word than words are separated with ( _ ) underscore symbol. Usually we declare constants with public static and final modifiers. 
+Ex : MAX_WIDTH
+
+
 
 
 **References:**
