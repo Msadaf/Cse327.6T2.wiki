@@ -27,7 +27,8 @@ Example:
 * Use parenthesis () after keywords if, else, do, while, for and foreach.
 * Use braces {}  to define a block of code, for classes, methods and local scopes.
 * Use brackets [] to declare array types and use when dereferencing array values.
-* Use semicolon ; to terminate statements.Use comma , separate consecutive identifiers in a variable declarations.
+* Use semicolon ; to terminate statements.
+* Use comma , separate consecutive identifiers in a variable declarations.
 * Use comma , to chain statements together inside a for statement.
 * Use colons :: to create a method or constructor references.
 * Use period . to separate package names from subpackages and classes and also use to separate  a variable or method from a reference variable.
