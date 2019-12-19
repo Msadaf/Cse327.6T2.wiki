@@ -35,6 +35,15 @@
 # SEARCH
 <img src="https://user-images.githubusercontent.com/37190335/68965796-d7b4d580-0806-11ea-8c15-f42496db0131.jpg" width="200" height="400">
 
+# Authentication:
+
+<a href="https://ibb.co/HY2LDpT"><img src="https://i.ibb.co/Xp4fZkx/Authentication.jpg" alt="Authentication" border="0"></a>
+
+
+# Push Notification:
+
+<a href="https://ibb.co/DkGhSx8"><img src="https://i.ibb.co/K7Nd3ML/Notification.jpg" alt="Notification" border="0"></a><br /><a target='_blank' href='https://poetandpoem.com/analysis-of-caged-bird-by-maya-angelou'>
+
 
 
 
